@@ -92,6 +92,66 @@
   }
 }
 
+/* Article body (Markdown rendered with Tailwind Typography's prose-invert). */
+.prose.article-body {
+  --tw-prose-invert-body: #c9ced8;
+  --tw-prose-invert-headings: #ffffff;
+  --tw-prose-invert-lead: var(--color-muted);
+  --tw-prose-invert-links: var(--color-accent);
+  --tw-prose-invert-bold: #ffffff;
+  --tw-prose-invert-counters: var(--color-muted);
+  --tw-prose-invert-bullets: var(--color-accent);
+  --tw-prose-invert-hr: var(--color-line);
+  --tw-prose-invert-quotes: #e6e8ee;
+  --tw-prose-invert-quote-borders: var(--color-accent);
+  --tw-prose-invert-captions: var(--color-muted);
+  --tw-prose-invert-code: #ffffff;
+  --tw-prose-invert-pre-code: #c9d1d9;
+  --tw-prose-invert-pre-bg: var(--color-panel);
+  --tw-prose-invert-th-borders: var(--color-line);
+  --tw-prose-invert-td-borders: var(--color-line);
+}
+
+.prose.article-body a {
+  text-decoration-color: rgba(199, 244, 91, 0.4);
+}
+
+.prose.article-body a:hover {
+  text-decoration-color: var(--color-accent);
+}
+
+.prose.article-body :not(pre) > code {
+  border-radius: 0.375rem;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 0.15em 0.4em;
+  font-weight: 400;
+}
+
+.prose.article-body :not(pre) > code::before,
+.prose.article-body :not(pre) > code::after {
+  content: none;
+}
+
+.prose.article-body blockquote p:first-of-type::before,
+.prose.article-body blockquote p:last-of-type::after {
+  content: none;
+}
+
+.prose.article-body pre {
+  border: 1px solid var(--color-line);
+  border-radius: 1rem;
+}
+
+.prose.article-body pre code.hljs {
+  padding: 0;
+  background: transparent;
+}
+
+.prose.article-body img {
+  border: 1px solid var(--color-line);
+  border-radius: 1rem;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
